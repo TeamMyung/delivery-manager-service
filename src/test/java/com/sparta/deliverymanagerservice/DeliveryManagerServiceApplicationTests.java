@@ -1,10 +1,10 @@
-package com.sparta.deliveryservice;
+package com.sparta.deliverymanagerservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DeliveryServiceApplicationTests {
+class DeliveryManagerServiceApplicationTests {
 
     @Test
     void contextLoads() {

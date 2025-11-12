@@ -1,18 +1,26 @@
 spring:
   application:
-    name: delivery-service
+    name: delivery-manager-service
   datasource:
-    url: jdbc:postgresql://localhost:5440/postgres
+    url: jdbc:postgresql://localhost:5441/postgres
     username: postgres
     password: ${POSTGRES_PASSWORD}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
-      ddl-auto: create
+      ddl-auto: update
     show-sql: true
     properties:
       hibernate:
         format_sql: true
+  sql:
+    init:
+      mode: always
 
 server:
-  port: 8088
+  port: 8089
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8888/eureka/
